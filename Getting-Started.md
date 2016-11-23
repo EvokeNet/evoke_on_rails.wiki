@@ -3,7 +3,7 @@
 ##Setting up EVOKE ON RAILS Locally
 
 ###Install Rails
-If you do not already have Rails installed you'll need to go through the appropriate steps to get Rails 4.2 up and running on your machine using ruby 2.1.1 (the same as EVOKE ON RAILS production servers).
+If you do not already have Rails installed you'll need to go through the appropriate steps to get Rails 5.0.0 up and running on your machine using ruby 2.2.2 (the same as EVOKE ON RAILS production servers).
 [Here is a good place to find the right tutorial for you.](http://railsapps.github.io/installing-rails.html)
 
 ###Install PostgreSQL
