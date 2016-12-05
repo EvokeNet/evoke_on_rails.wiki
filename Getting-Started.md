@@ -34,7 +34,7 @@ To seed the database with dummy data, run `rake db:seed dummy=true`.
 Run the `rails s` command to make sure everything installed properly. If the server starts up fine and is available at `localhost:3000` then you did it! EVOKE ON RAILS is successfully installed. If you go to `localhost:3000/home`, you can bypass the splash page.
 
 ### Image Upload
-Paperclip (a image upload gem) needs a hand from image magick so we can see what it has been uploaded. To support it, run those commands (unix/linux)
+Paperclip (a image upload gem) needs a hand from image magick so we can see what has been uploaded. To support it, run those commands (unix/linux)
 > `sudo apt-get update`
 
 > `sudo apt-get install imagemagick`
