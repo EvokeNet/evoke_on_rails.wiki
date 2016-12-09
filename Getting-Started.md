@@ -39,5 +39,9 @@ Paperclip (a image upload gem) needs a hand from image magick so we can see what
 
 > `sudo apt-get install imagemagick`
 
+### Assets Compilation
+**Common Issue:** _Asset was not declared to be precompiled in production_
+Add `Rails.application.config.assets.precompile += %w( _FILENAME_.css )` to `config/initializers/assets.rb` and restart your server
+
 ###Get Coding!
 Like seriously...What are you waiting for?
