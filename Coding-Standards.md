@@ -1,6 +1,6 @@
-#Coding Standards
+# Coding Standards
 
-###USE GIT
+### USE GIT
 We don't just use git to make your life more complicated. It serves a really important function of allowing us to quickly and effectively manage our versions and confidently add new code and features without fear of breaking the entire site! (We can always rollback if one commit does something bad). So in order to take full advantage of the wonderfulness that is Git, here are some basic guidelines:
 
 * **ABB (Always Be Branching):**
@@ -47,11 +47,11 @@ One of the nice things about using rails is that between Ruby, CoffeeScript, and
 
 Simple stuff.
 
-###Variable Names
+### Variable Names
 Just for consistencies sake we use `underscores_for_ruby` variables and `lowerCamelCase` for CoffeeScript Variables. **NOTE**: There is one little gotcha when it comes to working with rails variables (especially those resulting from ActiveRecord calls which is pluralization. Be very careful that variable names match up with the plurality of related ActiveRecord object. This will avoid a lot of headaches.
 
-###Controllers
+### Controllers
 Index, Show, New, Create, Edit, Update, Delete, Parameters, and a handful of small functions are all that should reside in a controller. If you find yourself adding a lot of code to a controller it can probably be moved to either a component or the model itself (depending on what the code does). We try to keep lean controllers.
 
-###DRY Coding
+### DRY Coding
 Like my sense of humor I like to keep my code dry. This is just one of those "duh" things that probably doesn't need to be said, but is still very important. DON'T REPEAT YOURSELF. DON'T REPEAT YOURSELF.
